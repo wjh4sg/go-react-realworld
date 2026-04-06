@@ -4,8 +4,8 @@ import (
 	"strings"
 
 	"github.com/gin-gonic/gin"
-	"github.com/gothinkster/realworld/apps/api-go/internal/service"
-	"github.com/gothinkster/realworld/apps/api-go/internal/support"
+	"github.com/wjh4sg/go-react-realworld/apps/api-go/internal/service"
+	"github.com/wjh4sg/go-react-realworld/apps/api-go/internal/support"
 )
 
 const userIDKey = "currentUserID"

@@ -5,10 +5,10 @@ import (
 
 	"github.com/gin-contrib/cors"
 	"github.com/gin-gonic/gin"
-	"github.com/gothinkster/realworld/apps/api-go/internal/config"
-	"github.com/gothinkster/realworld/apps/api-go/internal/httpapi/handlers"
-	"github.com/gothinkster/realworld/apps/api-go/internal/httpapi/middleware"
-	"github.com/gothinkster/realworld/apps/api-go/internal/service"
+	"github.com/wjh4sg/go-react-realworld/apps/api-go/internal/config"
+	"github.com/wjh4sg/go-react-realworld/apps/api-go/internal/httpapi/handlers"
+	"github.com/wjh4sg/go-react-realworld/apps/api-go/internal/httpapi/middleware"
+	"github.com/wjh4sg/go-react-realworld/apps/api-go/internal/service"
 )
 
 func NewRouter(cfg config.Config, svc *service.Service) *gin.Engine {

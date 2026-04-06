@@ -4,7 +4,7 @@ import (
 	"errors"
 	"strings"
 
-	"github.com/gothinkster/realworld/apps/api-go/internal/domain"
+	"github.com/wjh4sg/go-react-realworld/apps/api-go/internal/domain"
 	"gorm.io/gorm"
 	"gorm.io/gorm/clause"
 )

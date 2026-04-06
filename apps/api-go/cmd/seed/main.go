@@ -3,10 +3,10 @@ package main
 import (
 	"log"
 
-	"github.com/gothinkster/realworld/apps/api-go/internal/config"
-	"github.com/gothinkster/realworld/apps/api-go/internal/database"
-	"github.com/gothinkster/realworld/apps/api-go/internal/repository"
-	"github.com/gothinkster/realworld/apps/api-go/internal/service"
+	"github.com/wjh4sg/go-react-realworld/apps/api-go/internal/config"
+	"github.com/wjh4sg/go-react-realworld/apps/api-go/internal/database"
+	"github.com/wjh4sg/go-react-realworld/apps/api-go/internal/repository"
+	"github.com/wjh4sg/go-react-realworld/apps/api-go/internal/service"
 )
 
 func main() {

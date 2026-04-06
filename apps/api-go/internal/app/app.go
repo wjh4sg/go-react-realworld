@@ -3,11 +3,11 @@ package app
 import (
 	"net/http"
 
-	"github.com/gothinkster/realworld/apps/api-go/internal/config"
-	"github.com/gothinkster/realworld/apps/api-go/internal/database"
-	"github.com/gothinkster/realworld/apps/api-go/internal/httpapi"
-	"github.com/gothinkster/realworld/apps/api-go/internal/repository"
-	"github.com/gothinkster/realworld/apps/api-go/internal/service"
+	"github.com/wjh4sg/go-react-realworld/apps/api-go/internal/config"
+	"github.com/wjh4sg/go-react-realworld/apps/api-go/internal/database"
+	"github.com/wjh4sg/go-react-realworld/apps/api-go/internal/httpapi"
+	"github.com/wjh4sg/go-react-realworld/apps/api-go/internal/repository"
+	"github.com/wjh4sg/go-react-realworld/apps/api-go/internal/service"
 )
 
 func New(cfg config.Config) (http.Handler, error) {

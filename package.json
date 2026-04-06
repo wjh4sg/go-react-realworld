@@ -1,5 +1,5 @@
 {
-  "name": "realworld-conduit-workspace",
+  "name": "go-react-realworld",
   "private": true,
   "scripts": {
     "dev:api": "cd apps/api-go && go run ./cmd/api",

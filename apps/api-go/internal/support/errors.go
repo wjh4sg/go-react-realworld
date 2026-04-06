@@ -1,6 +1,6 @@
 package support
 
-import "github.com/gothinkster/realworld/apps/api-go/internal/domain"
+import "github.com/wjh4sg/go-react-realworld/apps/api-go/internal/domain"
 
 type AppError struct {
 	Status int

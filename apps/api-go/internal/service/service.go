@@ -5,9 +5,9 @@ import (
 	"strings"
 
 	"github.com/golang-jwt/jwt/v5"
-	"github.com/gothinkster/realworld/apps/api-go/internal/domain"
-	"github.com/gothinkster/realworld/apps/api-go/internal/repository"
-	"github.com/gothinkster/realworld/apps/api-go/internal/support"
+	"github.com/wjh4sg/go-react-realworld/apps/api-go/internal/domain"
+	"github.com/wjh4sg/go-react-realworld/apps/api-go/internal/repository"
+	"github.com/wjh4sg/go-react-realworld/apps/api-go/internal/support"
 	"golang.org/x/crypto/bcrypt"
 )
 

@@ -10,8 +10,8 @@ import (
 	"regexp"
 	"testing"
 
-	"github.com/gothinkster/realworld/apps/api-go/internal/app"
-	"github.com/gothinkster/realworld/apps/api-go/internal/config"
+	"github.com/wjh4sg/go-react-realworld/apps/api-go/internal/app"
+	"github.com/wjh4sg/go-react-realworld/apps/api-go/internal/config"
 	"github.com/stretchr/testify/require"
 )
 

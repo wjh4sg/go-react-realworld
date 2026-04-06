@@ -6,10 +6,10 @@ import (
 	"strconv"
 
 	"github.com/gin-gonic/gin"
-	"github.com/gothinkster/realworld/apps/api-go/internal/domain"
-	"github.com/gothinkster/realworld/apps/api-go/internal/httpapi/middleware"
-	"github.com/gothinkster/realworld/apps/api-go/internal/service"
-	"github.com/gothinkster/realworld/apps/api-go/internal/support"
+	"github.com/wjh4sg/go-react-realworld/apps/api-go/internal/domain"
+	"github.com/wjh4sg/go-react-realworld/apps/api-go/internal/httpapi/middleware"
+	"github.com/wjh4sg/go-react-realworld/apps/api-go/internal/service"
+	"github.com/wjh4sg/go-react-realworld/apps/api-go/internal/support"
 )
 
 type Handler struct {

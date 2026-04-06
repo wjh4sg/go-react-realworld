@@ -1,8 +1,8 @@
 package database
 
 import (
-	"github.com/gothinkster/realworld/apps/api-go/internal/config"
-	"github.com/gothinkster/realworld/apps/api-go/internal/domain"
+	"github.com/wjh4sg/go-react-realworld/apps/api-go/internal/config"
+	"github.com/wjh4sg/go-react-realworld/apps/api-go/internal/domain"
 	"gorm.io/driver/postgres"
 	"gorm.io/driver/sqlite"
 	"gorm.io/gorm"

@@ -1,4 +1,4 @@
-module github.com/gothinkster/realworld/apps/api-go
+module github.com/wjh4sg/go-react-realworld/apps/api-go
 
 go 1.25.1
 
