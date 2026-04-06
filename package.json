@@ -1,0 +1,22 @@
+{
+  "name": "realworld-conduit-workspace",
+  "private": true,
+  "scripts": {
+    "dev:api": "cd apps/api-go && go run ./cmd/api",
+    "dev:web": "npm --prefix apps/web run dev -- --host 0.0.0.0",
+    "dev": "concurrently \"npm run dev:api\" \"npm run dev:web\"",
+    "test:api": "cd apps/api-go && go test ./...",
+    "test:web": "npm --prefix apps/web test",
+    "test": "npm run test:api && npm run test:web",
+    "build:api": "cd apps/api-go && go build ./...",
+    "build:web": "npm --prefix apps/web run build",
+    "build": "npm run build:api && npm run build:web",
+    "seed": "cd apps/api-go && go run ./cmd/seed",
+    "postman-test": "newman run api/Conduit.postman_collection.json --env-var APIURL=http://localhost:3000/api",
+    "docker-up": "docker compose up --build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "newman": "^6.2.1"
+  }
+}

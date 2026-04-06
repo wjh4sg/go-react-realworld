@@ -1,0 +1,49 @@
+body {
+  min-height: 100vh;
+}
+
+button {
+  cursor: pointer;
+}
+
+.nav-tools {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.lang-switcher {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.nav-link.active {
+  color: rgba(0, 0, 0, 0.8) !important;
+}
+
+.tag-pill {
+  border: 0;
+}
+
+.page-link {
+  background: transparent;
+  border: 0;
+}
+
+.article-page .banner .btn,
+.article-page .banner a.btn {
+  margin-left: 0.5rem;
+}
+
+.comment-author-img {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  margin-right: 0.5rem;
+}
+
+.mod-options {
+  border: 0;
+  background: transparent;
+  color: #999;
+}
